@@ -1,0 +1,17 @@
+[package]
+name = "multisig"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = "21.0"
+soroban-kit-storage = { path = "../../crates/soroban-kit-storage" }
+
+[dev-dependencies]
+soroban-kit-testing = { path = "../../crates/soroban-kit-testing" }
+
+[profile.release]
+opt-level = 3

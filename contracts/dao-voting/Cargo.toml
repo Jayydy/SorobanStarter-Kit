@@ -1,0 +1,13 @@
+[package]
+name = "dao-voting"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = "21.0"
+
+[dev-dependencies]
+soroban-kit-testing = { path = "../../crates/soroban-kit-testing" }

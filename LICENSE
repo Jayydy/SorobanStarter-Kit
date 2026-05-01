@@ -1,0 +1,57 @@
+# License
+
+Soroban Starter Kit is licensed under the **Apache License 2.0**.
+
+## Apache License 2.0 Summary
+
+You are free to:
+
+- ✅ Use the software for any purpose
+- ✅ Copy and distribute the software
+- ✅ Modify the software
+- ✅ Use the software in proprietary applications
+
+You must:
+
+- ⚠️ Include a copy of the license
+- ⚠️ State significant changes made to the code
+- ⚠️ Include a notice file explaining changes (if applicable)
+
+You cannot:
+
+- ❌ Use trademarks
+- ❌ Hold the authors liable
+- ❌ Claim the modified software is official
+
+## Full License
+
+See [LICENSE](LICENSE) file for the complete Apache License 2.0 text.
+
+## Why Apache 2.0?
+
+Smart contract template libraries need to be usable in all downstream projects — commercial, open-source, and research — without license friction. 
+
+Apache 2.0's explicit patent grant is particularly important for contract-layer infrastructure, ensuring that both licensors and users have clear patent rights.
+
+## Third-Party Licenses
+
+This project depends on several open-source projects with their own licenses:
+
+- **Soroban SDK** - Apache 2.0
+- **syn** - MIT or Apache 2.0
+- **quote** - MIT or Apache 2.0
+- **clap** - MIT or Apache 2.0
+
+See `Cargo.lock` for complete dependency list.
+
+## Contributing
+
+By submitting contributions to this project, you agree that:
+
+1. Your contribution will be licensed under Apache 2.0
+2. You have the right to submit your contribution
+3. Your contribution is original or you have permission
+
+## Questions?
+
+For licensing questions, contact: license@stellar-oss.dev

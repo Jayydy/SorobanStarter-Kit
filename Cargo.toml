@@ -1,0 +1,30 @@
+[workspace]
+members = [
+    "contracts/token",
+    "contracts/escrow",
+    "contracts/multisig",
+    "contracts/timelock",
+    "contracts/vesting",
+    "contracts/dao-voting",
+    "contracts/nft",
+    "contracts/oracle",
+    "contracts/dex-pool",
+    "contracts/staking",
+    "contracts/access-control",
+    "contracts/upgradeable",
+    "crates/soroban-kit-macros",
+    "crates/soroban-kit-storage",
+    "crates/soroban-kit-testing",
+    "cli",
+]
+
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.76"
+
+[profile.release]
+opt-level = 3
+lto = true

@@ -1,0 +1,18 @@
+[package]
+name = "soroban-kit-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "soroban-kit"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+handlebars = "5.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+std = { version = "*" }
+
+[dev-dependencies]
+tempfile = "3.0"
